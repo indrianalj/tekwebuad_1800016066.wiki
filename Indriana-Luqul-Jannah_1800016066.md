@@ -26,16 +26,16 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 Untuk Download Node.JS Saya Menggunakan Windows Installer(.msi) 64-bit
 Link download Node.JS terdapat di website resmi Node.Js : https://nodejs.org/en/download/
 2. Install Node.JS
--Setelah Download selesai jalankan file Node.JS Installer(.msi)
--Pilih Direktori untuk menyimpan Node.JS
--Sesampainya di Custom Step Pembaca alangkah baiknya memahami
+-Setelah Download selesai jalankan file Node.JS Installer(.msi) 
+>>Pilih Direktori untuk menyimpan Node.JS
+>>Sesampainya di Custom Step Pembaca alangkah baiknya memahami
 bahwa Installer Node.JS melakukan pengesetan otomatis Path NPM/Node pada environment variable Windows.
--Next, Kemudian pilih Install dan Run Administrator
--Tunggu hingga Installasi selesai dan tekan finish.
--Cek Installasi Node.JS
+>>Next, Kemudian pilih Install dan Run Administrator
+>>Tunggu hingga Installasi selesai dan tekan finish.
+>>Cek Installasi Node.JS
 Untuk cek Installasi Node.JS telah terpasang dengan sempurna di Windows, Pembaca hanya cukup membuka CMD (Command Line) Windows dan mengetikkan perintah
--kemudian Enter
--Jika hasil command sudah benar, maka instalasi Node.JS sudah berhasil.
+>>kemudian Enter
+>>Jika hasil command sudah benar, maka instalasi Node.JS sudah berhasil.
 
 
 - Cantumkan hasil instalasi berupa screenshot versi nodejs dan npm yang berhasil dipasang :
