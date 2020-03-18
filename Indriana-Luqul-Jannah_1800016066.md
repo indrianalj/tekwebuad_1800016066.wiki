@@ -4,20 +4,21 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 
 
 **Ekosistem Sistem Operasi Pada Perangkat Anda :
-Spesifikasi Asus M409DA EK302T
-Layar TFT LCD dengan LED backlight 14 inci resolusi Full HD 1920 x 1080 piksel, Asus Splendid, Asus Eye Care, NanoEdge Display, 178° wide-view
-Prosesor AMD Ryzen 3 3200U dual-core dengan kecepatan 2,6GHz Turbo maksimal 3,5GHz
-Chipset AMD
-Grafis AMD Radeon RX Vega 3 iGPU
-Memori RAM 4GB DDR4-2400MHz, upgradeable to 16GB DDR4
-Storage hard disk 1TB SATA III 5400rpm
-Konektifitas WiFi, Bluetooth, Port USB 3.1 Gen 1, Port USB 3.1 Gen 1 Type-C, Port USB 2.0, Port HDMI, card reader, combo audio jack
-2 x 2W dual speaker stereo, ICEpower, SonicMaster Audio
-Kamera webcam dengan resolusi VGA
-Baterai 2 Cell 32WHr lithium-ion Battery, fast charging 60% dalam 49 menit
-Sistem Operasi Microsoft Windows 10 Home x64 Asli
-Dimensi 325 x 216 x 22.9 mm berat 1,5 kilogram
-Warna Transparent Silver dan Slate Grey
+-Spesifikasi Asus M409DA EK302T
+-Layar TFT LCD dengan LED backlight 14 inci resolusi Full HD 1920 x 1080 piksel, Asus Splendid, Asus Eye Care, NanoEdge 
+-Display, 178° wide-view
+-Prosesor AMD Ryzen 3 3200U dual-core dengan kecepatan 2,6GHz Turbo maksimal 3,5GHz
+-Chipset AMD
+-Grafis AMD Radeon RX Vega 3 iGPU
+-Memori RAM 4GB DDR4-2400MHz, upgradeable to 16GB DDR4
+-Storage hard disk 1TB SATA III 5400rpm
+-Konektifitas WiFi, Bluetooth, Port USB 3.1 Gen 1, Port USB 3.1 Gen 1 Type-C, Port USB 2.0, Port HDMI, card reader, combo audio jack
+-2 x 2W dual speaker stereo, ICEpower, SonicMaster Audio
+-Kamera webcam dengan resolusi VGA
+-Baterai 2 Cell 32WHr lithium-ion Battery, fast charging 60% dalam 49 menit
+-Sistem Operasi Microsoft Windows 10 Home x64 Asli
+-Dimensi 325 x 216 x 22.9 mm berat 1,5 kilogram
+-Warna Transparent Silver dan Slate Grey
 
 
 **langkah-langkah untuk melakukan istalasi NodeJS pada sistem operasi komputer Anda :
