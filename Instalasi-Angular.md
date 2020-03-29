@@ -27,4 +27,6 @@
    ![3](https://user-images.githubusercontent.com/62321656/77841057-3c6e3c80-71b8-11ea-80e4-179b9f597eea.png)
 
 10. Maka hasil tampilan beranda angular akan berubah sesuai kodingan dalam file halaman-utama.html.
+![IMG-20200329-WA0292](https://user-images.githubusercontent.com/62321656/77852923-69980a80-720b-11ea-9e1c-06864d8f3738.jpg)
+
     
