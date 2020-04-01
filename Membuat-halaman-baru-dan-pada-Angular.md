@@ -1,5 +1,6 @@
-MEMBUAT HALAMAN BARU DAN NAVIGASI PADA ANGULAR
-LANGKAH-LANGKAH :
+MEMBUAT HALAMAN BARU DAN NAVIGASI PADA ANGULAR.
+
+>>LANGKAH-LANGKAH :
 
 
 1.	Buka folder tekweb1800016066 >src >app, klik kanan , pilih git bash here untuk melakukan modifikasi di dalam folder app
