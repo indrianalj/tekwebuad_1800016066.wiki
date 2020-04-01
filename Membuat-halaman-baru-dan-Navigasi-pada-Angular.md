@@ -8,7 +8,7 @@ Langkah-Langkah :
 3.	Buka File app.component.html, app.module.ts, app-routing.module.ts, dan halaman-baru.component.html pada notepad++
 4.	Lalu editlah script file tersebut dengan script yang akan digunakan.
 ![kod](https://user-images.githubusercontent.com/62321656/78163373-82eec000-7472-11ea-89c2-2514bffe5c09.png)
-5.	Jika sudah selanjutnya buka CMD >> masuk ke repository tekweb1800016066 >> lalu ketik ng serve
+5.	Jika sudah selanjutnya buka CMD >> masuk ke direktori tekweb1800016066 >> lalu ketik ng serve
 ![trakhir](https://user-images.githubusercontent.com/62321656/78163434-94d06300-7472-11ea-94a6-35510e46db8a.png)
 6.	Lalu buka Localhost:4200
 7.	Maka tampilan akan seperti pada gambar dibawah ini 
