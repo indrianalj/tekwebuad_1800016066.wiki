@@ -238,5 +238,6 @@ Langkah-Langkah :
 ![69](https://user-images.githubusercontent.com/62321656/79891762-a5e61180-842b-11ea-9375-6198505f99c1.png)
 
 Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama yang berhasil didistribusikan dalam web. File yang berada dalam folder dist tersebut dapat juga Anda taruh pada hosting web sehingga dapat diakses melalui internet.
-Selain itu, selama proses membuat project 1 ini saya mengalami kendala pada internet sehingga pengerjaannya cukup lama. 
+
+~Selain itu, selama proses membuat project 1 ini saya mengalami kendala pada internet sehingga pengerjaannya cukup lama. Seperti Eror ketika menginstall buku-alamat, itu membutuhkan waktu berhari-hari sehingg sangat menguras waktu.
 ~Terimakasih, sekian.
